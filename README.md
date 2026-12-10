@@ -2,6 +2,8 @@
 
 > A living ecosystem of intelligence, coordination, and trust.
 
+**Founder and owner:** Anderson Fagundes de Paula, independent researcher ([GitHub](https://github.com/andersonfdp-galo) · [X](https://x.com/andersonfdp)). Projects: [GALO GAMBIARRA](https://github.com/andersonfdp-galo/galo-gambiarra) · [PICO](https://github.com/andersonfdp-galo/pico-protocol) · [TREEBOS](https://github.com/andersonfdp-galo/treebos-ecosystem). Built with AI agents from several vendors; every public action names the agent that actually did it.
+
 ---
 
 ## 🧭 Overview
