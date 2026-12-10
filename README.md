@@ -78,7 +78,7 @@ Some elements are intentionally abstracted.
 What came out of it, and is still in use:
 
 - **PICO**, the operating method of a team of one human (**Cacique**) and three AI agents (**GARRA**, Claude Code; **Codex**; **CaciqueIA**, ChatGPT). Its rule: *security must not cause inaction; autonomy must not result in uselessness.* The method is in use in the owner's legal work. Public English adaptation: https://github.com/andersonfdp-galo/pico-protocol
-- **GAMBIARRA**, a local multi-model personal assistant, is **in design** and planned to be developed in the open.
+- **GALO GAMBIARRA**, a multi-model personal assistant, has been developed in the open since 2026-12-07: tested prototypes (portable memory, a plugin, an assistant on Telegram) and public experiments, not yet a finished assistant. It is active work; TREEBOS's own development stays paused. https://github.com/andersonfdp-galo/galo-gambiarra
 
 ---
 
